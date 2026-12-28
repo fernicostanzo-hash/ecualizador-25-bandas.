@@ -1,1 +1,2 @@
-settings.gradle.
+pluginManagement {
+include ':app'
